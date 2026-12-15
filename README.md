@@ -1,5 +1,5 @@
 # Brain-Drain-Simulation
-ABM simulation on workforce attrition and 'brain drain' through social contagion and economic threshold analysis. Developed in NetLogo with statistical analysis in Python. 
+Agent-based simulation of workforce attrition and brain drain via social contagion and economic thresholds, built in NetLogo and Python.
 
 ---
 
@@ -35,7 +35,7 @@ Correlation analysis from this dataset provided the basis for the relationship b
 ---
 
 ### Findings
-* **Tipping Point:** Analysis shows how the environment remains stable stability until the CDI reaches a critical threshold (typically between 0.2 and 0.4).
+* **Tipping Point:** Analysis shows how the environment remains stable until the CDI reaches a critical threshold (typically between 0.2 and 0.4).
 * **Social Influence:** Results imply social contagion is a more powerful factor in mass resignations than individual economic factors, with senior departures acting as the primary catalyst for system failure.
 
 ---
